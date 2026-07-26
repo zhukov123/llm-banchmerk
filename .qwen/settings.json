@@ -1,0 +1,41 @@
+{
+  "env": {
+    "OLLAMA_API_KEY": "ollama",
+    "LM_STUDIO_API_KEY": "lm-studio"
+  },
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "qwen3.6-27b:Q4_K_M",
+        "name": "Qwen 3.6 27B Q4_K_M (LAN Ollama)",
+        "envKey": "OLLAMA_API_KEY",
+        "baseUrl": "http://192.168.1.216:11434/v1",
+        "description": "Qwen 3.6 27B served by LAN Ollama",
+        "generationConfig": {
+          "timeout": 300000,
+          "maxRetries": 1,
+          "contextWindowSize": 65536,
+          "modalities": {
+            "image": true
+          },
+          "samplingParams": {
+            "temperature": 0.2,
+            "max_tokens": 8192
+          }
+        }
+      }
+    ]
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  },
+  "tools": {
+    "approvalMode": "auto"
+  },
+  "model": {
+    "name": "qwen3.6-27b:Q4_K_M"
+  },
+  "$version": 4
+}

@@ -1,0 +1,2 @@
+input_tokens,output_target,thread_count,prompt_eval_speed_avg,gen_speed_avg,ttft_avg_s,p50_s,p95_s,p99_s,actual_input_tokens_min,actual_input_tokens_max,actual_output_tokens_min,actual_output_tokens_max
+100,100,1,34.3,3.9,60.481,60.481,60.481,60.481,227,227,200,200
